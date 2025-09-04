@@ -1,0 +1,368 @@
+{
+  "prices": {
+    "PRD-001": {
+      "price": 65,
+      "discount": 10
+    },
+    "PRD-002": {
+      "price": 35,
+      "discount": 0
+    },
+    "PRD-003": {
+      "price": 60,
+      "discount": 0
+    },
+    "PRD-004": {
+      "price": 320,
+      "discount": 15
+    },
+    "PRD-005": {
+      "price": 120,
+      "discount": 0
+    },
+    "PRD-006": {
+      "price": 380,
+      "discount": 0
+    },
+    "PRD-007": {
+      "price": 80,
+      "discount": 11
+    },
+    "PRD-008": {
+      "price": 150,
+      "discount": 0
+    },
+    "PRD-009": {
+      "price": 180,
+      "discount": 0
+    },
+    "PRD-010": {
+      "price": 250,
+      "discount": 0
+    },
+    "PRD-011": {
+      "price": 80,
+      "discount": 0
+    },
+    "PRD-012": {
+      "price": 120,
+      "discount": 5
+    },
+    "PRD-013": {
+      "price": 100,
+      "discount": 0
+    },
+    "PRD-014": {
+      "price": 150,
+      "discount": 0
+    },
+    "PRD-015": {
+      "price": 120,
+      "discount": 0
+    },
+    "PRD-016": {
+      "price": 50,
+      "discount": 0
+    },
+    "PRD-017": {
+      "price": 50,
+      "discount": 14
+    },
+    "PRD-018": {
+      "price": 300,
+      "discount": 0
+    },
+    "PRD-019": {
+      "price": 120,
+      "discount": 0
+    },
+    "PRD-020": {
+      "price": 80,
+      "discount": 0
+    },
+    "PRD-021": {
+      "price": 80,
+      "discount": 30
+    },
+    "PRD-022": {
+      "price": 30,
+      "discount": 0
+    },
+    "PRD-023": {
+      "price": 45,
+      "discount": 0
+    },
+    "PRD-024": {
+      "price": 20,
+      "discount": 0
+    },
+    "PRD-025": {
+      "price": 80,
+      "discount": 0
+    },
+    "PRD-026": {
+      "price": 120,
+      "discount": 24
+    },
+    "PRD-027": {
+      "price": 80,
+      "discount": 0
+    },
+    "PRD-028": {
+      "price": 30,
+      "discount": 0
+    },
+    "PRD-029": {
+      "price": 150,
+      "discount": 0
+    },
+    "PRD-030": {
+      "price": 300,
+      "discount": 3
+    }
+  },
+  "stocks": {
+    "PRD-001": 500,
+    "PRD-002": 200,
+    "PRD-003": 400,
+    "PRD-004": 15,
+    "PRD-005": 40,
+    "PRD-006": 60,
+    "PRD-007": 50,
+    "PRD-008": 27,
+    "PRD-009": 5000,
+    "PRD-010": 45,
+    "PRD-011": 20000,
+    "PRD-012": 80,
+    "PRD-013": 90,
+    "PRD-014": 400,
+    "PRD-015": 80000,
+    "PRD-016": 110,
+    "PRD-017": 150,
+    "PRD-018": 15000,
+    "PRD-019": 50,
+    "PRD-020": 40,
+    "PRD-021": 85,
+    "PRD-022": 61,
+    "PRD-023": 54,
+    "PRD-024": 14517,
+    "PRD-025": 11,
+    "PRD-026": 22,
+    "PRD-027": 6,
+    "PRD-028": 18,
+    "PRD-029": 14,
+    "PRD-030": 2500
+  },
+  "products": [
+    {
+      "name": "Молоко пастеризованное",
+      "article": "PRD-001",
+      "description": "Свежее молоко высшего качества.",
+      "producer": "АгроМир",
+      "measurePoint": "л."
+    },
+    {
+      "name": "Хлеб ржаной",
+      "article": "PRD-002",
+      "description": "Традиционный хлеб с насыщенным вкусом.",
+      "producer": "Зернышко",
+      "measurePoint": "шт."
+    },
+    {
+      "name": "Картофель молодой",
+      "article": "PRD-003",
+      "description": "Нежный картофель нового урожая.",
+      "producer": "Ферма Сибири",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Сыр Российский",
+      "article": "PRD-004",
+      "description": "Классический сыр российского производства.",
+      "producer": "Сыродел",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Апельсины свежие",
+      "article": "PRD-005",
+      "description": "Сочные апельсины высокого качества.",
+      "producer": "Фрукты мира",
+      "measurePoint": "шт."
+    },
+    {
+      "name": "Колбаса вареная Докторская",
+      "article": "PRD-006",
+      "description": "Диетическая колбаса высшего сорта.",
+      "producer": "Мясницкий ряд",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Рис длиннозерный",
+      "article": "PRD-007",
+      "description": "Белый рис идеальной формы для гарнира.",
+      "producer": "Золотая крупица",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Помидоры красные",
+      "article": "PRD-008",
+      "description": "Спелые помидоры с ярким ароматом.",
+      "producer": "Огородный рай",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Масло сливочное",
+      "article": "PRD-009",
+      "description": "Натуральное масло высокого качества.",
+      "producer": "Масляный край",
+      "measurePoint": "г."
+    },
+    {
+      "name": "Курица охлажденная целая",
+      "article": "PRD-010",
+      "description": "Охлаждённая курица первой свежести.",
+      "producer": "Петуховские фермы",
+      "measurePoint": "шт."
+    },
+    {
+      "name": "Майонез классический",
+      "article": "PRD-011",
+      "description": "Традиционный майонез домашнего вкуса.",
+      "producer": "Майонезофф",
+      "measurePoint": "г."
+    },
+    {
+      "name": "Макароны спагетти",
+      "article": "PRD-012",
+      "description": "Итальянские макаронные изделия высшего класса.",
+      "producer": "Italiano Verace",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Яблоки антоновка",
+      "article": "PRD-013",
+      "description": "Антоновские яблоки с кисловатым вкусом.",
+      "producer": "Фруктовая долина",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Огурцы солёные",
+      "article": "PRD-014",
+      "description": "Домашняя засолка огурчиков хрустящих.",
+      "producer": "Соленья и варенья",
+      "measurePoint": "бан."
+    },
+    {
+      "name": "Творог жирный",
+      "article": "PRD-015",
+      "description": "Высококачественный творог с большим содержанием жира.",
+      "producer": "Корова Бурёнушка",
+      "measurePoint": "г."
+    },
+    {
+      "name": "Сахар-песок",
+      "article": "PRD-016",
+      "description": "Стандартный сахар белого цвета.",
+      "producer": "Руссахар",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Морковь молодая",
+      "article": "PRD-017",
+      "description": "Молодая морковь свежего урожая.",
+      "producer": "Овощевод",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Кофе молотый",
+      "article": "PRD-018",
+      "description": "Ароматный кофе мелкого помола.",
+      "producer": "Kofemania",
+      "measurePoint": "г."
+    },
+    {
+      "name": "Шоколад молочный",
+      "article": "PRD-019",
+      "description": "Сладкий шоколад с нежным вкусом молока.",
+      "producer": "Конфаэль",
+      "measurePoint": "шт."
+    },
+    {
+      "name": "Горох сушеный",
+      "article": "PRD-020",
+      "description": "Высушенный горох для приготовления блюд.",
+      "producer": "Крупянка",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Яйцо куриное отборное",
+      "article": "PRD-021",
+      "description": "Отборные яйца крупного размера.",
+      "producer": "Птицефабрика Золотое яйцо",
+      "measurePoint": "уп."
+    },
+    {
+      "name": "Капуста белокочанная",
+      "article": "PRD-022",
+      "description": "Белокочанная капуста хорошего качества.",
+      "producer": "Зелёный сад",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Мука пшеничная высший сорт",
+      "article": "PRD-023",
+      "description": "Мука из лучших сортов пшеницы.",
+      "producer": "Мелькомбинат №1",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Соль поваренная",
+      "article": "PRD-024",
+      "description": "Простая соль поваренного типа.",
+      "producer": "Илецксоль",
+      "measurePoint": "г."
+    },
+    {
+      "name": "Консервы рыбные сайра натуральная",
+      "article": "PRD-025",
+      "description": "Рыба сайра натурального консервирования.",
+      "producer": "Дальневосточная рыба",
+      "measurePoint": "бан."
+    },
+    {
+      "name": "Перец болгарский свежий",
+      "article": "PRD-026",
+      "description": "Свежий сладкий перец разных цветов.",
+      "producer": "Южные овощи",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Семечки подсолнечные жареные",
+      "article": "PRD-027",
+      "description": "Жареные семечки с приятным вкусом.",
+      "producer": "Щёлкунчик",
+      "measurePoint": "г."
+    },
+    {
+      "name": "Лук репчатый",
+      "article": "PRD-028",
+      "description": "Репчатый лук стандартной формы и размера.",
+      "producer": "Агрофирма Луковик",
+      "measurePoint": "кг."
+    },
+    {
+      "name": "Чай чёрный байховый",
+      "article": "PRD-029",
+      "description": "Хороший черный чай рассыпной традиционного изготовления.",
+      "producer": "Tea Land",
+      "measurePoint": "г."
+    },
+    {
+      "name": "Мед натуральный липовый",
+      "article": "PRD-030",
+      "description": "Натуральный мёд, собранный пчелами с липовых деревьев.",
+      "producer": "Пасека Липовка",
+      "measurePoint": "г."
+    }
+  ]
+}
